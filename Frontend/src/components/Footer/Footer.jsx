@@ -55,13 +55,13 @@ const Footer = () => {
               <div className="contact-icon">
                 <FmdGoodIcon />
               </div>
-              <p>1/11 West Masi street,Madurai,Bharath. </p>
+              <p>8, Byculla, Mumbai </p>
             </div>
             <div className="contact-mode">
               <div className="contact-icon">
                 <CallIcon />
               </div>
-              <p>+91 96298 20305</p>
+              <p>+91 98765 43210</p>
             </div>
             <div className="contact-mode">
               <div className="contact-icon">
